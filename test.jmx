@@ -53,7 +53,7 @@
           <hashTree/>
           
           <DurationAssertion guiclass='DurationAssertionGui' testclass='DurationAssertion' testname='Duration Assertion' enabled='true'>
-            <stringProp name='DurationAssertion.duration'>3</stringProp>
+            <stringProp name='DurationAssertion.duration'>3000</stringProp>
           </DurationAssertion>
           <hashTree/>
         </hashTree>
